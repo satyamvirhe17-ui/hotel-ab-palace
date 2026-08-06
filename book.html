@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Room & Enquire | Hotel AB Palace, Indore</title>
+  <meta name="description" content="Direct booking enquiry for Hotel AB Palace near Rajwada, Indore. Pre-filled WhatsApp reservation generator and front desk contact.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header scrolled">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/img/logo.svg" alt="Hotel AB Palace Logo" height="55">
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="dormitory.html">Dormitory</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="book.html" class="btn btn-brass-outline active">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section-padding" style="padding-top: 140px; background-color: var(--ivory); border-bottom: 1px solid var(--stone);">
+    <div class="container">
+      <p class="mono-utility-brass">DIRECT CLIENT-SIDE ENQUIRY</p>
+      <h1>Reserve Your Stay</h1>
+      <p style="max-width: 640px; margin-top: 12px;">Fill out your trip dates below to generate an instant pre-filled WhatsApp enquiry message directly to our front desk.</p>
+    </div>
+  </section>
+
+  <!-- Booking Form & Phone Call Grid -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="split-7-5">
+        
+        <!-- Form Column -->
+        <div class="col-7 scroll-rise">
+          <div class="booking-form-wrap">
+            <h2 style="margin-bottom: 24px; font-size: 1.75rem;">WhatsApp Booking Generator</h2>
+            
+            <div id="form-error-msg" style="display:none; color: #9B1B30; padding: 10px; background-color: #FCE8E6; border: 1px solid #9B1B30; margin-bottom: 16px; font-size: 0.9rem;"></div>
+
+            <form id="whatsapp-booking-form">
+              <div class="form-group-full">
+                <label class="form-field-label" for="book-name">Your Full Name *</label>
+                <input type="text" id="book-name" class="form-control-input" placeholder="e.g. Ramesh Kumar" required>
+              </div>
+
+              <div class="form-grid-2">
+                <div>
+                  <label class="form-field-label" for="book-checkin">Check-In Date *</label>
+                  <input type="date" id="book-checkin" class="form-control-input" required>
+                </div>
+                <div>
+                  <label class="form-field-label" for="book-checkout">Check-Out Date *</label>
+                  <input type="date" id="book-checkout" class="form-control-input" required>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div>
+                  <label class="form-field-label" for="book-room">Accommodation Type *</label>
+                  <select id="book-room" class="form-control-select" required>
+                    <option value="Deluxe Room">Deluxe Room (Private Bath, AC)</option>
+                    <option value="Standard Room">Standard Room (Cosy, AC)</option>
+                    <option value="Family Room">Family Room (Multiple Beds)</option>
+                    <option value="Mixed Dormitory Bed">Mixed Dormitory Bed (15-20 Beds)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-field-label" for="book-guests">Number of Guests *</label>
+                  <select id="book-guests" class="form-control-select" required>
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests" selected>2 Guests</option>
+                    <option value="3 Guests">3 Guests</option>
+                    <option value="4+ Guests">4+ Guests / Family Group</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group-full">
+                <label class="form-field-label" for="book-message">Optional Notes / Arrival Time</label>
+                <textarea id="book-message" class="form-control-textarea" rows="3" placeholder="e.g. Arriving via train at 2 PM, need ground floor room..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-maroon" style="width: 100%; padding: 16px;">
+                💬 Open Pre-filled WhatsApp Enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Phone & Portals Column -->
+        <div class="col-5 scroll-rise">
+          <div style="background-color: var(--ivory); border: 1px solid var(--stone); padding: 32px; border-radius: var(--radius); margin-bottom: 24px;">
+            <p class="mono-utility-brass">PREFER A DIRECT PHONE CALL?</p>
+            <h3 style="margin-top: 6px; margin-bottom: 12px;">Call Front Desk Directly</h3>
+            <p style="font-size: 0.95rem; margin-bottom: 20px;">Speak to our reception staff immediately to verify instant room availability.</p>
+
+            <a href="tel:+919826644155" class="btn btn-brass-outline" style="width: 100%; text-align: center;">
+              📞 Call +91 98266 44155
+            </a>
+          </div>
+
+          <!-- Outbound Booking Portals -->
+          <div style="background-color: var(--ivory); border: 1px solid var(--stone); padding: 32px; border-radius: var(--radius);">
+            <p class="mono-utility">ONLINE TRAVEL PORTALS</p>
+            <h3 style="margin-top: 6px; margin-bottom: 16px;">Book via OTA Partners</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <a href="https://www.makemytrip.com/" target="_blank" rel="noopener" class="channel-card" style="color: var(--maroon-deep); border-color: var(--stone);">
+                <span class="mono-utility-brass">MAKEMYTRIP</span>
+                <strong>View Hotel AB Palace on MakeMyTrip &rarr;</strong>
+              </a>
+
+              <a href="https://www.goibibo.com/" target="_blank" rel="noopener" class="channel-card" style="color: var(--maroon-deep); border-color: var(--stone);">
+                <span class="mono-utility-brass">GOIBIBO</span>
+                <strong>View Hotel AB Palace on Goibibo &rarr;</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4 style="color: var(--cream);">HOTEL AB PALACE</h4>
+        <p style="font-size: 0.9rem; color: var(--stone); margin-top: 8px;">91, Nandlalpura Square, Near Rajwada, Indore</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Private Rooms</a></li>
+          <li><a href="dormitory.html">Mixed Dormitory</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <p class="mono-utility-brass">+91 98266 44155</p>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <p style="font-size: 0.85rem; color: var(--stone);">Near Rajwada, Indore</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-bar">
+    <div class="mobile-sticky-inner">
+      <a href="tel:+919826644155" class="btn btn-brass-outline" style="background-color: var(--cream);">📞 Call Desk</a>
+      <a href="https://wa.me/919826644155" target="_blank" rel="noopener" class="btn btn-maroon">💬 WhatsApp</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

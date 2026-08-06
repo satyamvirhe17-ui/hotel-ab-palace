@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Hotel AB Palace, Indore</title>
+  <meta name="description" content="View real photographs of rooms, dormitory, reception, and nearby Rajwada palace landmarks at Hotel AB Palace, Indore.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header scrolled">
+    <div class="container nav-wrap">
+      <a href="index.html" class="nav-brand">
+        <img src="assets/img/logo.svg" alt="Hotel AB Palace Logo" height="55">
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="dormitory.html">Dormitory</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="book.html" class="btn btn-brass-outline">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section-padding" style="padding-top: 140px; background-color: var(--ivory); border-bottom: 1px solid var(--stone);">
+    <div class="container">
+      <p class="mono-utility-brass">REAL PHOTOGRAPHY</p>
+      <h1>Photo Gallery</h1>
+      <p style="max-width: 640px; margin-top: 12px;">Honest, unretouched daylight photographs of our hotel facade, private rooms, dormitory beds, and surrounding Indore heritage spots.</p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Filter Bar -->
+      <div class="gallery-filter-bar">
+        <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+        <button class="gallery-filter-btn" data-filter="rooms">Private Rooms</button>
+        <button class="gallery-filter-btn" data-filter="dorm">Dormitory</button>
+        <button class="gallery-filter-btn" data-filter="common">Common Areas</button>
+        <button class="gallery-filter-btn" data-filter="nearby">Nearby Rajwada</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-masonry-grid">
+        <div class="gallery-item-card" data-category="common">
+          <img src="assets/img/hero-facade.jpg" alt="Hotel AB Palace Street Facade at Nandlalpura Square">
+        </div>
+
+        <div class="gallery-item-card" data-category="rooms">
+          <img src="assets/img/deluxe-01.jpg" alt="Deluxe Room Double Bed Interior">
+        </div>
+
+        <div class="gallery-item-card" data-category="dorm">
+          <img src="assets/img/dorm-01.jpg" alt="15-20 Bed Mixed Dormitory Bunk Beds">
+        </div>
+
+        <div class="gallery-item-card" data-category="rooms">
+          <img src="assets/img/standard-01.jpg" alt="Standard Room Bedding">
+        </div>
+
+        <div class="gallery-item-card" data-category="nearby">
+          <img src="assets/img/rajwada.jpg" alt="Historic Rajwada Palace Facade in Indore">
+        </div>
+
+        <div class="gallery-item-card" data-category="dorm">
+          <img src="assets/img/dorm-02.jpg" alt="Dormitory Bunk Beds and Lockers">
+        </div>
+
+        <div class="gallery-item-card" data-category="rooms">
+          <img src="assets/img/family-01.jpg" alt="Family Room Multiple Beds Layout">
+        </div>
+
+        <div class="gallery-item-card" data-category="common">
+          <img src="assets/img/reception.jpg" alt="Front Desk Reception Counter">
+        </div>
+
+        <div class="gallery-item-card" data-category="nearby">
+          <img src="assets/img/krishnapura-chhatri.jpg" alt="Krishnapura Chhatri Monument Near Rajwada">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="gallery-lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <img src="" alt="" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4 style="color: var(--cream);">HOTEL AB PALACE</h4>
+        <p style="font-size: 0.9rem; color: var(--stone); margin-top: 8px;">91, Nandlalpura Square, Near Rajwada, Indore</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="rooms.html">Private Rooms</a></li>
+          <li><a href="dormitory.html">Mixed Dormitory</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Direct Contact</h4>
+        <p class="mono-utility-brass">+91 98266 44155</p>
+      </div>
+      <div class="footer-col">
+        <h4>Location</h4>
+        <p style="font-size: 0.85rem; color: var(--stone);">Near Rajwada, Indore</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky-bar">
+    <div class="mobile-sticky-inner">
+      <a href="tel:+919826644155" class="btn btn-brass-outline" style="background-color: var(--cream);">📞 Call Desk</a>
+      <a href="https://wa.me/919826644155" target="_blank" rel="noopener" class="btn btn-maroon">💬 WhatsApp</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
